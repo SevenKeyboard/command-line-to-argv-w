@@ -17,7 +17,7 @@ namespace SevenKeyboard
 {
     public static partial class CommandLineToArgvW
     {
-        // The original default passes an empty string directly to the Windows parser.
+        // The default passes an empty string directly to the Windows parser.
         public static bool TryGet(out string[] arguments) => TryGet("", out arguments);
 
         public static bool TryGet(string commandLine, out string[] arguments)
